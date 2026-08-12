@@ -1,0 +1,10 @@
+﻿namespace Entities.Exceptions
+{
+    public sealed class CategoryNotFoundException : NotFoundException
+    {
+        public CategoryNotFoundException(int id)
+            : base($"ID değeri {id} olan kategori bulunamadı.")
+        {
+        }
+    }
+}

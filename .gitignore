@@ -1,0 +1,16 @@
+.vs/
+**/bin/
+**/obj/
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+logs/
+**/logs/
+Media/
+**/Media/
+
+.DS_Store
+Thumbs.db

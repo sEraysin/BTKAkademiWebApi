@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="bsStoreApp/bsStoreApp.csproj" />
+  <Project Path="Entities/Entities.csproj" Id="fa5cd2b8-8056-40f4-93ca-faa9c28c8c9f" />
+  <Project Path="Presentation/Presentation.csproj" Id="5ae47975-210f-4b9e-8f6b-5cc1289ffe1c" />
+  <Project Path="Repositories/Repositories.csproj" Id="fbf77a61-9679-4325-a2fd-d7e676677096" />
+  <Project Path="Services/Services.csproj" Id="2896d9be-38d8-4f5e-a443-4769926e2f0c" />
+</Solution>
